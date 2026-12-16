@@ -1,3 +1,14 @@
 name: my-First-Workflow
 
 on: push
+
+jobs:
+  job1:
+  name: JOB1 
+
+run-on: ubuntu-latest
+steps:
+- name: Running in single command in job1
+run: echo " Hi This My Github WorkFlow" 
+-name: checking os relase for github hosted runnner
+run: cat/etc/os-release
